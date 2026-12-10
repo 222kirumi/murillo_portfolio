@@ -1,0 +1,25 @@
+@import "tailwindcss";
+
+/* Dark mode is switched by adding the "dark" class on <html> (see useTheme.js) */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* ============================================================
+   EASY COLORS + FONT - change these to re-theme the whole site
+   (you can then use them as bg-brand, text-brand, bg-ink, ...)
+   ============================================================ */
+@theme {
+  --font-sans: 'Poppins', ui-sans-serif, system-ui, sans-serif;
+  --color-brand: #a86b8c;
+  --color-brand-dark: #8a5470;
+  --color-brand-light: #c58fb0;
+  --color-ink: #120d12;
+  --color-panel: #1c141c;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  font-family: var(--font-sans);
+}
