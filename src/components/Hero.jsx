@@ -18,7 +18,7 @@ export default function Hero({ name, typedWords, tagline, socials }) {
           </p>
           <h1 className="text-4xl font-extrabold leading-tight sm:text-5xl lg:text-6xl">{name}</h1>
           <h2 className="mt-3 min-h-10 text-xl font-semibold sm:text-2xl lg:text-3xl">
-            I&apos;m a{' '}min-h-10
+            I&apos;m a{' '}
             <span className="text-brand">
               <Typewriter words={typedWords} />
             </span>
