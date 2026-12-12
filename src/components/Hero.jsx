@@ -25,7 +25,6 @@ export default function Hero({ name, typedWords, tagline, socials }) {
           </h2>
           <p className="mt-5 max-w-xl text-base leading-relaxed text-slate-600 dark:text-slate-300">{tagline}</p>
 
-          {/* Call to action buttons */}
           <div className="mt-8 flex flex-wrap gap-3">
             <a
               href="#projects"
