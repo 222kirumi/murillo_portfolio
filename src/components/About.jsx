@@ -7,7 +7,6 @@ export default function About({ paragraphs, education, techStack, skillGroups })
         <SectionHeading title="About & Skills" subtitle="A little about me and what I work with" />
 
         <div className="grid gap-10 lg:grid-cols-2">
-          {/* Left: background */}
           <div>
             <h3 className="mb-4 text-xl font-bold">My background</h3>
             {paragraphs.map((text) => (
@@ -21,7 +20,7 @@ export default function About({ paragraphs, education, techStack, skillGroups })
               {education.map(({ id, title, place, period }) => (
                 <li
                   key={id}
-                  className="rounded-xl border border-brand/30 bg-white p-4 shadow-sm dark:bg-panel"
+                  className="rounded-xl border border-brand/30 bg-white p-4 shadow-sm transition hover:border-brand dark:bg-panel"
                 >
                   <p className="font-semibold">{title}</p>
                   <p className="text-sm text-slate-600 dark:text-slate-300">{place}</p>
@@ -43,7 +42,6 @@ export default function About({ paragraphs, education, techStack, skillGroups })
             </ul>
           </div>
 
-          {/* Right: skill bars */}
           <div className="space-y-6">
             {skillGroups.map(({ id, title, skills }) => (
               <div key={id} className="rounded-2xl border border-brand/30 bg-white p-6 shadow-sm dark:bg-panel">
