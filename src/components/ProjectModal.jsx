@@ -12,7 +12,6 @@ export default function ProjectModal({ project, onClose }) {
     }
     document.addEventListener('keydown', handleKey)
 
-    // stop the page behind the pop-up from scrolling
     const previousOverflow = document.body.style.overflow
     document.body.style.overflow = 'hidden'
 
@@ -71,7 +70,6 @@ export default function ProjectModal({ project, onClose }) {
           ))}
         </ul>
 
-        {/* Links only show if you filled them in projects.js */}
         {(liveUrl || repoUrl) && (
           <div className="mt-6 flex flex-wrap gap-3">
             {liveUrl && (
