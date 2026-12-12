@@ -1,9 +1,3 @@
-// ============================================================
-//  EDIT THIS FILE - your skills. level is 0 to 100.
-//  To add a skill: copy one { name, level } line.
-//  To add a group: copy a whole { id, title, skills } block.
-// ============================================================
-
 export const skillGroups = [
   {
     id: 'web',
@@ -20,7 +14,7 @@ export const skillGroups = [
     id: 'tools',
     title: 'Design & Tools',
     skills: [
-      { name: 'Figma', level: 70 },
+      { name: 'Figma', level: 90 },
       { name: 'Git & GitHub', level: 50 },
       { name: 'Flutter', level: 55 },
     ],
@@ -31,7 +25,8 @@ export const skillGroups = [
     skills: [
       { name: 'Make-up Artistry', level: 90 },
       { name: 'Cosplay', level: 85 },
-      { name: 'Music', level: 80 },
+      { name: 'Crafting/DIY projects', level: 80 },
+      { name: 'Drawing/Painting', level: 75 },
     ],
   },
 ]
