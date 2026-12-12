@@ -20,7 +20,6 @@ export default function Navbar({ name, theme, onToggleTheme }) {
           {firstName}
         </a>
 
-        {/* Desktop links */}
         <ul className="hidden items-center gap-8 md:flex">
           {links.map(({ id, label }) => (
             <li key={id}>
@@ -37,7 +36,6 @@ export default function Navbar({ name, theme, onToggleTheme }) {
         <div className="flex items-center gap-2">
           <ThemeToggle theme={theme} onToggle={onToggleTheme} />
 
-          {/* Mobile menu button */}
           <button
             type="button"
             onClick={() => setMenuOpen((open) => !open)}
@@ -50,7 +48,6 @@ export default function Navbar({ name, theme, onToggleTheme }) {
         </div>
       </nav>
 
-      {/* Mobile links */}
       {menuOpen && (
         <ul className="border-t border-brand/20 bg-white px-4 py-3 md:hidden dark:bg-ink">
           {links.map(({ id, label }) => (
